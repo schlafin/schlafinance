@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-05T04:05:14Z",
+ "generated_at": "2026-12-06T03:42:48Z",
  "window": {
   "start": "2025-02-01",
   "end": "2027-04-30"
@@ -45997,6 +45997,14 @@
    "status": "scheduled"
   },
   {
+   "id": "earn-HERE-2026-12-08",
+   "definition": "earnings",
+   "date": "2026-12-08",
+   "title": "Here Group Limited earnings",
+   "symbol": "HERE",
+   "status": "scheduled"
+  },
+  {
    "id": "earn-KFY-2026-12-08",
    "definition": "earnings",
    "date": "2026-12-08",
@@ -46375,6 +46383,16 @@
    "status": "scheduled"
   },
   {
+   "id": "earn-FEIM-2026-12-09",
+   "definition": "earnings",
+   "date": "2026-12-09",
+   "title": "Frequency Electronics Incorporated earnings",
+   "symbol": "FEIM",
+   "status": "scheduled",
+   "time": "16:05",
+   "note": "After market close (typical time)"
+  },
+  {
    "id": "earn-JACK-2026-12-09",
    "definition": "earnings",
    "date": "2026-12-09",
@@ -46521,14 +46539,6 @@
    "status": "scheduled"
   },
   {
-   "id": "earn-UEC-2026-12-09",
-   "definition": "earnings",
-   "date": "2026-12-09",
-   "title": "Uranium Energy Corporation earnings",
-   "symbol": "UEC",
-   "status": "scheduled"
-  },
-  {
    "id": "earn-USAU-2026-12-09",
    "definition": "earnings",
    "date": "2026-12-09",
@@ -46594,6 +46604,14 @@
    "note": "Before market open (typical time)"
   },
   {
+   "id": "earn-BZAI-2026-12-10",
+   "definition": "earnings",
+   "date": "2026-12-10",
+   "title": "Blaize Holdings Incorporated earnings",
+   "symbol": "BZAI",
+   "status": "scheduled"
+  },
+  {
    "id": "earn-CIEN-2026-12-10",
    "definition": "earnings",
    "date": "2026-12-10",
@@ -46642,11 +46660,19 @@
    "note": "Before market open (typical time)"
   },
   {
-   "id": "earn-FEIM-2026-12-10",
+   "id": "earn-DOYU-2026-12-10",
    "definition": "earnings",
    "date": "2026-12-10",
-   "title": "Frequency Electronics Incorporated earnings",
-   "symbol": "FEIM",
+   "title": "Douyu International Holdings Limited earnings",
+   "symbol": "DOYU",
+   "status": "scheduled"
+  },
+  {
+   "id": "earn-DTSS-2026-12-10",
+   "definition": "earnings",
+   "date": "2026-12-10",
+   "title": "Datasea Intelligent Technology Limited earnings",
+   "symbol": "DTSS",
    "status": "scheduled"
   },
   {
@@ -46676,6 +46702,22 @@
    "note": "Before market open (typical time)"
   },
   {
+   "id": "earn-HUBG-2026-12-10",
+   "definition": "earnings",
+   "date": "2026-12-10",
+   "title": "Hub Group Incorporated earnings",
+   "symbol": "HUBG",
+   "status": "scheduled"
+  },
+  {
+   "id": "earn-ICG-2026-12-10",
+   "definition": "earnings",
+   "date": "2026-12-10",
+   "title": "Intchains Group Limited earnings",
+   "symbol": "ICG",
+   "status": "scheduled"
+  },
+  {
    "id": "earn-IMPP-2026-12-10",
    "definition": "earnings",
    "date": "2026-12-10",
@@ -46684,11 +46726,11 @@
    "status": "scheduled"
   },
   {
-   "id": "earn-KMTS-2026-12-10",
+   "id": "earn-ITP-2026-12-10",
    "definition": "earnings",
    "date": "2026-12-10",
-   "title": "Kestra Medical Technologies Limited earnings",
-   "symbol": "KMTS",
+   "title": "It Tech Packaging Incorporated earnings",
+   "symbol": "ITP",
    "status": "scheduled"
   },
   {
@@ -46717,7 +46759,9 @@
    "date": "2026-12-10",
    "title": "Live Ventures Incorporated earnings",
    "symbol": "LIVE",
-   "status": "scheduled"
+   "status": "scheduled",
+   "time": "07:00",
+   "note": "Before market open (typical time)"
   },
   {
    "id": "earn-LOVE-2026-12-10",
@@ -46748,6 +46792,14 @@
    "note": "After market close (typical time)"
   },
   {
+   "id": "earn-MTR-2026-12-10",
+   "definition": "earnings",
+   "date": "2026-12-10",
+   "title": "Mesa Royalty Trust earnings",
+   "symbol": "MTR",
+   "status": "scheduled"
+  },
+  {
    "id": "earn-NX-2026-12-10",
    "definition": "earnings",
    "date": "2026-12-10",
@@ -46764,6 +46816,22 @@
    "status": "scheduled",
    "time": "16:05",
    "note": "After market close (typical time)"
+  },
+  {
+   "id": "earn-PRT-2026-12-10",
+   "definition": "earnings",
+   "date": "2026-12-10",
+   "title": "Permrock Royalty Trust earnings",
+   "symbol": "PRT",
+   "status": "scheduled"
+  },
+  {
+   "id": "earn-QUIT-2026-12-10",
+   "definition": "earnings",
+   "date": "2026-12-10",
+   "title": "Achieve Life Sciences Incorporated earnings",
+   "symbol": "QUIT",
+   "status": "scheduled"
   },
   {
    "id": "earn-RENT-2026-12-10",
@@ -46792,6 +46860,14 @@
    "status": "scheduled"
   },
   {
+   "id": "earn-SEGG-2026-12-10",
+   "definition": "earnings",
+   "date": "2026-12-10",
+   "title": "Sports Entertainment Gaming Global Corporation earnings",
+   "symbol": "SEGG",
+   "status": "scheduled"
+  },
+  {
    "id": "earn-SFIX-2026-12-10",
    "definition": "earnings",
    "date": "2026-12-10",
@@ -46800,6 +46876,24 @@
    "status": "scheduled",
    "time": "16:05",
    "note": "After market close (typical time)"
+  },
+  {
+   "id": "earn-SHPH-2026-12-10",
+   "definition": "earnings",
+   "date": "2026-12-10",
+   "title": "Shuttle Pharmaceuticals Holdings Incorporated earnings",
+   "symbol": "SHPH",
+   "status": "scheduled"
+  },
+  {
+   "id": "earn-UEC-2026-12-10",
+   "definition": "earnings",
+   "date": "2026-12-10",
+   "title": "Uranium Energy Corporation earnings",
+   "symbol": "UEC",
+   "status": "scheduled",
+   "time": "07:00",
+   "note": "Before market open (typical time)"
   },
   {
    "id": "earn-UROY-2026-12-10",
@@ -46945,6 +47039,16 @@
    "status": "scheduled"
   },
   {
+   "id": "earn-KMTS-2026-12-14",
+   "definition": "earnings",
+   "date": "2026-12-14",
+   "title": "Kestra Medical Technologies Limited earnings",
+   "symbol": "KMTS",
+   "status": "scheduled",
+   "time": "16:05",
+   "note": "After market close (typical time)"
+  },
+  {
    "id": "earn-ORCL-2026-12-14",
    "definition": "earnings",
    "date": "2026-12-14",
@@ -46998,23 +47102,6 @@
    "status": "scheduled",
    "time": "16:05",
    "note": "After market close (typical time)"
-  },
-  {
-   "id": "earn-LEN-2026-12-15",
-   "definition": "earnings",
-   "date": "2026-12-15",
-   "title": "Lennar Corporation earnings",
-   "symbol": "LEN",
-   "status": "scheduled",
-   "star": true
-  },
-  {
-   "id": "earn-LEN.B-2026-12-15",
-   "definition": "earnings",
-   "date": "2026-12-15",
-   "title": "Lennar Corporation earnings",
-   "symbol": "LEN.B",
-   "status": "scheduled"
   },
   {
    "id": "earn-NDSN-2026-12-15",
@@ -47071,7 +47158,9 @@
    "date": "2026-12-16",
    "title": "Abm Industries Incorporated earnings",
    "symbol": "ABM",
-   "status": "scheduled"
+   "status": "scheduled",
+   "time": "07:00",
+   "note": "Before market open (typical time)"
   },
   {
    "id": "earn-EPAC-2026-12-16",
@@ -47088,6 +47177,8 @@
    "title": "Jabil Incorporated earnings",
    "symbol": "JBL",
    "status": "scheduled",
+   "time": "07:00",
+   "note": "Before market open (typical time)",
    "star": true
   },
   {
@@ -47097,6 +47188,27 @@
    "title": "Gee Group Incorporated earnings",
    "symbol": "JOB",
    "status": "scheduled"
+  },
+  {
+   "id": "earn-LEN-2026-12-16",
+   "definition": "earnings",
+   "date": "2026-12-16",
+   "title": "Lennar Corporation earnings",
+   "symbol": "LEN",
+   "status": "scheduled",
+   "time": "16:05",
+   "note": "After market close (typical time)",
+   "star": true
+  },
+  {
+   "id": "earn-LEN.B-2026-12-16",
+   "definition": "earnings",
+   "date": "2026-12-16",
+   "title": "Lennar Corporation earnings",
+   "symbol": "LEN.B",
+   "status": "scheduled",
+   "time": "16:05",
+   "note": "After market close (typical time)"
   },
   {
    "id": "earn-MLKN-2026-12-16",
@@ -47189,7 +47301,9 @@
    "date": "2026-12-17",
    "title": "Mission Produce Incorporated earnings",
    "symbol": "AVO",
-   "status": "scheduled"
+   "status": "scheduled",
+   "time": "16:05",
+   "note": "After market close (typical time)"
   },
   {
    "id": "earn-BB-2026-12-17",
@@ -48314,23 +48428,15 @@
    "id": "earn-BFLR-2027-01-13",
    "definition": "earnings",
    "date": "2027-01-13",
-   "title": "Blueflare Inc earnings",
+   "title": "Blueflare Incorporated earnings",
    "symbol": "BFLR",
-   "status": "scheduled"
-  },
-  {
-   "id": "earn-BGOUF-2027-01-13",
-   "definition": "earnings",
-   "date": "2027-01-13",
-   "title": "Bgouf earnings",
-   "symbol": "BGOUF",
    "status": "scheduled"
   },
   {
    "id": "earn-BMRA-2027-01-13",
    "definition": "earnings",
    "date": "2027-01-13",
-   "title": "Biomerica Inc earnings",
+   "title": "Biomerica Incorporated earnings",
    "symbol": "BMRA",
    "status": "scheduled"
   },
@@ -48338,24 +48444,16 @@
    "id": "earn-C-2027-01-13",
    "definition": "earnings",
    "date": "2027-01-13",
-   "title": "Citigroup Inc earnings",
+   "title": "Citigroup Incorporated earnings",
    "symbol": "C",
    "status": "scheduled",
    "star": true
   },
   {
-   "id": "earn-FNGR-2027-01-13",
-   "definition": "earnings",
-   "date": "2027-01-13",
-   "title": "Fngr earnings",
-   "symbol": "FNGR",
-   "status": "scheduled"
-  },
-  {
    "id": "earn-FUL-2027-01-13",
    "definition": "earnings",
    "date": "2027-01-13",
-   "title": "H.B. Fuller Company earnings",
+   "title": "H. B. Fuller Company earnings",
    "symbol": "FUL",
    "status": "scheduled"
   },
@@ -48363,7 +48461,7 @@
    "id": "earn-HOMB-2027-01-13",
    "definition": "earnings",
    "date": "2027-01-13",
-   "title": "Home Bancshares Inc earnings",
+   "title": "Home Bancshares Incorporated earnings",
    "symbol": "HOMB",
    "status": "scheduled"
   },
@@ -48371,7 +48469,7 @@
    "id": "earn-HOVR-2027-01-13",
    "definition": "earnings",
    "date": "2027-01-13",
-   "title": "New Horizon Aircraft Ltd earnings",
+   "title": "New Horizon Aircraft Limited earnings",
    "symbol": "HOVR",
    "status": "scheduled"
   },
@@ -48379,7 +48477,7 @@
    "id": "earn-INFY-2027-01-13",
    "definition": "earnings",
    "date": "2027-01-13",
-   "title": "Infosys Ltd earnings",
+   "title": "Infosys Limited earnings",
    "symbol": "INFY",
    "status": "scheduled"
   },
@@ -48387,7 +48485,7 @@
    "id": "earn-JCTC-2027-01-13",
    "definition": "earnings",
    "date": "2027-01-13",
-   "title": "Jewett-Cameron Trading Co. Ltd earnings",
+   "title": "Jewett-Cameron Trading Company earnings",
    "symbol": "JCTC",
    "status": "scheduled"
   },
@@ -48395,7 +48493,7 @@
    "id": "earn-LEDS-2027-01-13",
    "definition": "earnings",
    "date": "2027-01-13",
-   "title": "Semileds Corp earnings",
+   "title": "Semileds Corporation earnings",
    "symbol": "LEDS",
    "status": "scheduled"
   },
@@ -48403,7 +48501,7 @@
    "id": "earn-LOOP-2027-01-13",
    "definition": "earnings",
    "date": "2027-01-13",
-   "title": "Loop Industries Inc earnings",
+   "title": "Loop Industries Incorporated earnings",
    "symbol": "LOOP",
    "status": "scheduled"
   },
@@ -48411,7 +48509,7 @@
    "id": "earn-NTRP-2027-01-13",
    "definition": "earnings",
    "date": "2027-01-13",
-   "title": "Neurotrope Inc earnings",
+   "title": "Nexttrip Incorporated earnings",
    "symbol": "NTRP",
    "status": "scheduled"
   },
@@ -48419,7 +48517,7 @@
    "id": "earn-PLG-2027-01-13",
    "definition": "earnings",
    "date": "2027-01-13",
-   "title": "Platinum Group Metals Ltd earnings",
+   "title": "Platinum Group Metals Limited earnings",
    "symbol": "PLG",
    "status": "scheduled"
   },
@@ -48427,7 +48525,7 @@
    "id": "earn-RFIL-2027-01-13",
    "definition": "earnings",
    "date": "2027-01-13",
-   "title": "Rf Industries Ltd earnings",
+   "title": "Rf Industries Limited earnings",
    "symbol": "RFIL",
    "status": "scheduled"
   },
@@ -48435,7 +48533,7 @@
    "id": "earn-UCB-2027-01-13",
    "definition": "earnings",
    "date": "2027-01-13",
-   "title": "United Community Banks Inc earnings",
+   "title": "United Community Banks Incorporated earnings",
    "symbol": "UCB",
    "status": "scheduled"
   },
@@ -48452,7 +48550,7 @@
    "id": "earn-XHG-2027-01-13",
    "definition": "earnings",
    "date": "2027-01-13",
-   "title": "Xchange Tec.Inc American Depositary Shares earnings",
+   "title": "Xchange Tec.Incorporated earnings",
    "symbol": "XHG",
    "status": "scheduled"
   },
@@ -52045,6 +52143,8 @@
    "title": "Dover Corp earnings",
    "symbol": "DOV",
    "status": "scheduled",
+   "time": "07:00",
+   "note": "Before market open (typical time)",
    "star": true
   },
   {
@@ -52246,6 +52346,14 @@
    "star": true
   },
   {
+   "id": "earn-MKC.V-2027-01-28",
+   "definition": "earnings",
+   "date": "2027-01-28",
+   "title": "Mccormick & Company Incorporated earnings",
+   "symbol": "MKC.V",
+   "status": "scheduled"
+  },
+  {
    "id": "earn-MSBI-2027-01-28",
    "definition": "earnings",
    "date": "2027-01-28",
@@ -52299,7 +52407,9 @@
    "date": "2027-01-28",
    "title": "Nokia Corp earnings",
    "symbol": "NOK",
-   "status": "scheduled"
+   "status": "scheduled",
+   "time": "07:00",
+   "note": "Before market open (typical time)"
   },
   {
    "id": "earn-NTRS-2027-01-28",
@@ -52374,6 +52484,8 @@
    "title": "Pultegroup Inc earnings",
    "symbol": "PHM",
    "status": "scheduled",
+   "time": "07:00",
+   "note": "Before market open (typical time)",
    "star": true
   },
   {
@@ -52511,6 +52623,8 @@
    "title": "Valero Energy Corp earnings",
    "symbol": "VLO",
    "status": "scheduled",
+   "time": "07:00",
+   "note": "Before market open (typical time)",
    "star": true
   },
   {
