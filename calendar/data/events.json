@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-06T03:42:48Z",
+ "generated_at": "2026-12-07T04:01:38Z",
  "window": {
   "start": "2025-02-01",
   "end": "2027-04-30"
@@ -45690,7 +45690,7 @@
    "date": "2026-12-07",
    "title": "Apartment Investment And Management Company earnings",
    "symbol": "AIV",
-   "status": "scheduled"
+   "status": "released"
   },
   {
    "id": "earn-CBAT-2026-12-07",
@@ -45698,7 +45698,7 @@
    "date": "2026-12-07",
    "title": "Cbak Energy Technology Limited earnings",
    "symbol": "CBAT",
-   "status": "scheduled"
+   "status": "released"
   },
   {
    "id": "earn-CURR-2026-12-07",
@@ -45706,7 +45706,7 @@
    "date": "2026-12-07",
    "title": "Currenc Group Incorporated earnings",
    "symbol": "CURR",
-   "status": "scheduled"
+   "status": "released"
   },
   {
    "id": "earn-GDC-2026-12-07",
@@ -45714,7 +45714,7 @@
    "date": "2026-12-07",
    "title": "Gd Culture Group Limited earnings",
    "symbol": "GDC",
-   "status": "scheduled"
+   "status": "released"
   },
   {
    "id": "earn-GDEV-2026-12-07",
@@ -45722,7 +45722,7 @@
    "date": "2026-12-07",
    "title": "Gdev Incorporated earnings",
    "symbol": "GDEV",
-   "status": "scheduled"
+   "status": "released"
   },
   {
    "id": "earn-HTT-2026-12-07",
@@ -45730,7 +45730,7 @@
    "date": "2026-12-07",
    "title": "High Templar Tech Limited earnings",
    "symbol": "HTT",
-   "status": "scheduled"
+   "status": "released"
   },
   {
    "id": "earn-IPST-2026-12-07",
@@ -45738,7 +45738,7 @@
    "date": "2026-12-07",
    "title": "Ip Strategy Holdings Incorporated earnings",
    "symbol": "IPST",
-   "status": "scheduled"
+   "status": "released"
   },
   {
    "id": "earn-LOT-2026-12-07",
@@ -45746,7 +45746,7 @@
    "date": "2026-12-07",
    "title": "Lotus Technology Incorporated earnings",
    "symbol": "LOT",
-   "status": "scheduled"
+   "status": "released"
   },
   {
    "id": "earn-MOMO-2026-12-07",
@@ -45754,7 +45754,7 @@
    "date": "2026-12-07",
    "title": "Hello Group Incorporated earnings",
    "symbol": "MOMO",
-   "status": "scheduled",
+   "status": "released",
    "time": "07:00",
    "note": "Before market open (typical time)"
   },
@@ -45764,7 +45764,7 @@
    "date": "2026-12-07",
    "title": "Oil-Dri Corporation Of America earnings",
    "symbol": "ODC",
-   "status": "scheduled",
+   "status": "released",
    "time": "16:05",
    "note": "After market close (typical time)"
   },
@@ -45774,7 +45774,7 @@
    "date": "2026-12-07",
    "title": "Toll Brothers Incorporated earnings",
    "symbol": "TOL",
-   "status": "scheduled",
+   "status": "released",
    "time": "16:05",
    "note": "After market close (typical time)"
   },
@@ -48564,7 +48564,7 @@
    "id": "earn-AXIL-2027-01-14",
    "definition": "earnings",
    "date": "2027-01-14",
-   "title": "Axil Brands Inc earnings",
+   "title": "Axil Brands Incorporated earnings",
    "symbol": "AXIL",
    "status": "scheduled"
   },
@@ -48580,7 +48580,7 @@
    "id": "earn-GBX-2027-01-14",
    "definition": "earnings",
    "date": "2027-01-14",
-   "title": "Greenbrier Cos. Inc earnings",
+   "title": "Greenbrier Companies Incorporated (The) earnings",
    "symbol": "GBX",
    "status": "scheduled"
   },
@@ -48588,7 +48588,7 @@
    "id": "earn-HELE-2027-01-14",
    "definition": "earnings",
    "date": "2027-01-14",
-   "title": "Helen Of Troy Ltd earnings",
+   "title": "Helen Of Troy Limited earnings",
    "symbol": "HELE",
    "status": "scheduled"
   },
@@ -48596,60 +48596,12 @@
    "id": "earn-JPM-2027-01-14",
    "definition": "earnings",
    "date": "2027-01-14",
-   "title": "Jpmorgan Chase & Company earnings",
+   "title": "J P Morgan Chase & Company earnings",
    "symbol": "JPM",
    "status": "scheduled",
    "time": "07:00",
    "note": "Before market open (typical time)",
    "star": true
-  },
-  {
-   "id": "earn-JPM-PC-2027-01-14",
-   "definition": "earnings",
-   "date": "2027-01-14",
-   "title": "Jpm-Pc earnings",
-   "symbol": "JPM-PC",
-   "status": "scheduled"
-  },
-  {
-   "id": "earn-JPM-PD-2027-01-14",
-   "definition": "earnings",
-   "date": "2027-01-14",
-   "title": "Jpm-Pd earnings",
-   "symbol": "JPM-PD",
-   "status": "scheduled"
-  },
-  {
-   "id": "earn-JPM-PJ-2027-01-14",
-   "definition": "earnings",
-   "date": "2027-01-14",
-   "title": "Jpm-Pj earnings",
-   "symbol": "JPM-PJ",
-   "status": "scheduled"
-  },
-  {
-   "id": "earn-JPM-PK-2027-01-14",
-   "definition": "earnings",
-   "date": "2027-01-14",
-   "title": "Jpm-Pk earnings",
-   "symbol": "JPM-PK",
-   "status": "scheduled"
-  },
-  {
-   "id": "earn-JPM-PL-2027-01-14",
-   "definition": "earnings",
-   "date": "2027-01-14",
-   "title": "Jpm-Pl earnings",
-   "symbol": "JPM-PL",
-   "status": "scheduled"
-  },
-  {
-   "id": "earn-JPM-PM-2027-01-14",
-   "definition": "earnings",
-   "date": "2027-01-14",
-   "title": "Jpm-Pm earnings",
-   "symbol": "JPM-PM",
-   "status": "scheduled"
   },
   {
    "id": "earn-LNN-2027-01-14",
@@ -48663,7 +48615,7 @@
    "id": "earn-NEOG-2027-01-14",
    "definition": "earnings",
    "date": "2027-01-14",
-   "title": "Neogen Corp earnings",
+   "title": "Neogen Corporation earnings",
    "symbol": "NEOG",
    "status": "scheduled"
   },
@@ -48671,7 +48623,7 @@
    "id": "earn-NTIC-2027-01-14",
    "definition": "earnings",
    "date": "2027-01-14",
-   "title": "Northern Technologies International Corp earnings",
+   "title": "Northern Technologies International Corporation earnings",
    "symbol": "NTIC",
    "status": "scheduled"
   },
@@ -48679,7 +48631,7 @@
    "id": "earn-RPM-2027-01-14",
    "definition": "earnings",
    "date": "2027-01-14",
-   "title": "Rpm International Inc earnings",
+   "title": "Rpm International Incorporated earnings",
    "symbol": "RPM",
    "status": "scheduled"
   },
@@ -48687,23 +48639,15 @@
    "id": "earn-RYDE-2027-01-14",
    "definition": "earnings",
    "date": "2027-01-14",
-   "title": "Ryde Group Ltd - Class A earnings",
+   "title": "Ryde Group Limited earnings",
    "symbol": "RYDE",
-   "status": "scheduled"
-  },
-  {
-   "id": "earn-SFSHF-2027-01-14",
-   "definition": "earnings",
-   "date": "2027-01-14",
-   "title": "Sfshf earnings",
-   "symbol": "SFSHF",
    "status": "scheduled"
   },
   {
    "id": "earn-SMPL-2027-01-14",
    "definition": "earnings",
    "date": "2027-01-14",
-   "title": "Simply Good Foods Company earnings",
+   "title": "The Simply Good Foods Company earnings",
    "symbol": "SMPL",
    "status": "scheduled"
   },
@@ -48711,7 +48655,7 @@
    "id": "earn-SNX-2027-01-14",
    "definition": "earnings",
    "date": "2027-01-14",
-   "title": "Td Synnex Corp earnings",
+   "title": "Td Synnex Corporation earnings",
    "symbol": "SNX",
    "status": "scheduled"
   },
@@ -48719,7 +48663,7 @@
    "id": "earn-TLRY-2027-01-14",
    "definition": "earnings",
    "date": "2027-01-14",
-   "title": "Tilray Brands Inc earnings",
+   "title": "Tilray Brands Incorporated earnings",
    "symbol": "TLRY",
    "status": "scheduled"
   },
