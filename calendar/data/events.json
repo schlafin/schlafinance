@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-13T09:55:20Z",
+ "generated_at": "2026-12-14T10:29:41Z",
  "window": {
   "start": "2025-02-01",
   "end": "2027-04-30"
@@ -47138,7 +47138,7 @@
    "date": "2026-12-14",
    "title": "Abivax Sa earnings",
    "symbol": "ABVX",
-   "status": "scheduled",
+   "status": "released",
    "time": "16:05",
    "note": "After market close (typical time)"
   },
@@ -47148,7 +47148,7 @@
    "date": "2026-12-14",
    "title": "Apartment Investment And Management Company earnings",
    "symbol": "AIV",
-   "status": "scheduled"
+   "status": "released"
   },
   {
    "id": "earn-ARKR-2026-12-14",
@@ -47156,7 +47156,7 @@
    "date": "2026-12-14",
    "title": "Ark Restaurants Corporation earnings",
    "symbol": "ARKR",
-   "status": "scheduled",
+   "status": "released",
    "time": "16:05",
    "note": "After market close (typical time)"
   },
@@ -47166,7 +47166,7 @@
    "date": "2026-12-14",
    "title": "Cbak Energy Technology Limited earnings",
    "symbol": "CBAT",
-   "status": "scheduled"
+   "status": "released"
   },
   {
    "id": "earn-CSBR-2026-12-14",
@@ -47174,7 +47174,7 @@
    "date": "2026-12-14",
    "title": "Champions Oncology Incorporated earnings",
    "symbol": "CSBR",
-   "status": "scheduled",
+   "status": "released",
    "time": "16:05",
    "note": "After market close (typical time)"
   },
@@ -47184,7 +47184,7 @@
    "date": "2026-12-14",
    "title": "Currenc Group Incorporated earnings",
    "symbol": "CURR",
-   "status": "scheduled"
+   "status": "released"
   },
   {
    "id": "earn-ELVA-2026-12-14",
@@ -47192,7 +47192,7 @@
    "date": "2026-12-14",
    "title": "Electrovaya Incorporated earnings",
    "symbol": "ELVA",
-   "status": "scheduled",
+   "status": "released",
    "time": "16:05",
    "note": "After market close (typical time)"
   },
@@ -47202,7 +47202,7 @@
    "date": "2026-12-14",
    "title": "Gd Culture Group Limited earnings",
    "symbol": "GDC",
-   "status": "scheduled"
+   "status": "released"
   },
   {
    "id": "earn-GDEV-2026-12-14",
@@ -47210,7 +47210,7 @@
    "date": "2026-12-14",
    "title": "Gdev Incorporated earnings",
    "symbol": "GDEV",
-   "status": "scheduled"
+   "status": "released"
   },
   {
    "id": "earn-HTT-2026-12-14",
@@ -47218,7 +47218,7 @@
    "date": "2026-12-14",
    "title": "High Templar Tech Limited earnings",
    "symbol": "HTT",
-   "status": "scheduled"
+   "status": "released"
   },
   {
    "id": "earn-HYFT-2026-12-14",
@@ -47226,7 +47226,7 @@
    "date": "2026-12-14",
    "title": "Mindwalk Holdings Corporation earnings",
    "symbol": "HYFT",
-   "status": "scheduled",
+   "status": "released",
    "time": "16:05",
    "note": "After market close (typical time)"
   },
@@ -47236,7 +47236,7 @@
    "date": "2026-12-14",
    "title": "Ip Strategy Holdings Incorporated earnings",
    "symbol": "IPST",
-   "status": "scheduled"
+   "status": "released"
   },
   {
    "id": "earn-KMTS-2026-12-14",
@@ -47244,7 +47244,7 @@
    "date": "2026-12-14",
    "title": "Kestra Medical Technologies Limited earnings",
    "symbol": "KMTS",
-   "status": "scheduled",
+   "status": "released",
    "time": "16:05",
    "note": "After market close (typical time)"
   },
@@ -47254,7 +47254,7 @@
    "date": "2026-12-14",
    "title": "Lotus Technology Incorporated earnings",
    "symbol": "LOT",
-   "status": "scheduled"
+   "status": "released"
   },
   {
    "id": "earn-ORCL-2026-12-14",
@@ -47262,7 +47262,7 @@
    "date": "2026-12-14",
    "title": "Oracle Corporation earnings",
    "symbol": "ORCL",
-   "status": "scheduled",
+   "status": "released",
    "time": "16:05",
    "note": "After market close (typical time)",
    "star": true
@@ -47273,7 +47273,7 @@
    "date": "2026-12-14",
    "title": "Dave & Buster'S Entertainment Incorporated earnings",
    "symbol": "PLAY",
-   "status": "scheduled",
+   "status": "released",
    "time": "16:05",
    "note": "After market close (typical time)"
   },
@@ -47283,7 +47283,7 @@
    "date": "2026-12-14",
    "title": "Zedge Incorporated earnings",
    "symbol": "ZDGE",
-   "status": "scheduled",
+   "status": "released",
    "time": "07:00",
    "note": "Before market open (typical time)"
   },
@@ -49913,7 +49913,7 @@
    "id": "earn-ADUR-2027-01-21",
    "definition": "earnings",
    "date": "2027-01-21",
-   "title": "Aduro Clean Technologies Inc earnings",
+   "title": "Aduro Clean Technologies Incorporated earnings",
    "symbol": "ADUR",
    "status": "scheduled"
   },
@@ -49921,7 +49921,7 @@
    "id": "earn-BLK-2027-01-21",
    "definition": "earnings",
    "date": "2027-01-21",
-   "title": "Blackrock Finance Inc earnings",
+   "title": "Blackrock Incorporated earnings",
    "symbol": "BLK",
    "status": "scheduled",
    "star": true
@@ -49930,7 +49930,7 @@
    "id": "earn-BSVN-2027-01-21",
    "definition": "earnings",
    "date": "2027-01-21",
-   "title": "Bank7 Corp earnings",
+   "title": "Bank7 Corporation earnings",
    "symbol": "BSVN",
    "status": "scheduled"
   },
@@ -49946,7 +49946,7 @@
    "id": "earn-GS-2027-01-21",
    "definition": "earnings",
    "date": "2027-01-21",
-   "title": "Goldman Sachs Group Inc earnings",
+   "title": "The Goldman Sachs Group Incorporated earnings",
    "symbol": "GS",
    "status": "scheduled",
    "star": true
@@ -49955,7 +49955,7 @@
    "id": "earn-IIIN-2027-01-21",
    "definition": "earnings",
    "date": "2027-01-21",
-   "title": "Insteel Industries Inc earnings",
+   "title": "Insteel Industries Incorporated earnings",
    "symbol": "IIIN",
    "status": "scheduled"
   },
@@ -49963,7 +49963,7 @@
    "id": "earn-JBHT-2027-01-21",
    "definition": "earnings",
    "date": "2027-01-21",
-   "title": "J.B. Hunt Transport Services Inc earnings",
+   "title": "J.B. Hunt Transport Services Incorporated earnings",
    "symbol": "JBHT",
    "status": "scheduled",
    "star": true
@@ -49981,7 +49981,7 @@
    "id": "earn-PLD-2027-01-21",
    "definition": "earnings",
    "date": "2027-01-21",
-   "title": "Prologis Inc earnings",
+   "title": "Prologis Incorporated earnings",
    "symbol": "PLD",
    "status": "scheduled",
    "time": "07:00",
@@ -49989,18 +49989,10 @@
    "star": true
   },
   {
-   "id": "earn-SURVF-2027-01-21",
-   "definition": "earnings",
-   "date": "2027-01-21",
-   "title": "Survf earnings",
-   "symbol": "SURVF",
-   "status": "scheduled"
-  },
-  {
    "id": "earn-TRX-2027-01-21",
    "definition": "earnings",
    "date": "2027-01-21",
-   "title": "Trx Gold Corp earnings",
+   "title": "Trx Gold Corporation earnings",
    "symbol": "TRX",
    "status": "scheduled"
   },
@@ -50008,7 +50000,7 @@
    "id": "earn-TSM-2027-01-21",
    "definition": "earnings",
    "date": "2027-01-21",
-   "title": "Taiwan Semiconductor Manufacturing earnings",
+   "title": "Taiwan Semiconductor Manufacturing Company Limited earnings",
    "symbol": "TSM",
    "status": "scheduled"
   },
@@ -50024,7 +50016,7 @@
    "id": "earn-WAFD-2027-01-21",
    "definition": "earnings",
    "date": "2027-01-21",
-   "title": "Wafd Inc earnings",
+   "title": "Wafd Incorporated earnings",
    "symbol": "WAFD",
    "status": "scheduled"
   },
