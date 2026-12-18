@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-17T03:02:18Z",
+ "generated_at": "2026-12-18T01:57:59Z",
  "window": {
   "start": "2025-02-01",
   "end": "2027-04-30"
@@ -10878,7 +10878,7 @@
    "period": "2026-09",
    "status": "released",
    "actuals": {
-    "yoy": 8.1
+    "yoy": 8.0
    }
   },
   {
@@ -10915,7 +10915,7 @@
    "period": "2026-09",
    "status": "released",
    "actuals": {
-    "starts": 1191.0,
+    "starts": 1197.0,
     "permits": 1398.0
    }
   },
@@ -41472,7 +41472,7 @@
    "period": "2026-10",
    "status": "released",
    "actuals": {
-    "starts": 1309.0,
+    "starts": 1282.0,
     "permits": 1297.0
    }
   },
@@ -46988,7 +46988,7 @@
    "period": "2026-12-05",
    "status": "released",
    "actuals": {
-    "initial_claims": 193.0
+    "initial_claims": 195.0
    }
   },
   {
@@ -48030,49 +48030,70 @@
    "id": "fed_balance_sheet-2026-12-17",
    "definition": "fed_balance_sheet",
    "date": "2026-12-17",
-   "status": "scheduled"
+   "period": "2026-12-16",
+   "status": "released",
+   "actuals": {
+    "total_assets": 6750.0
+   }
   },
   {
    "id": "housing_starts-2026-12-17",
    "definition": "housing_starts",
    "date": "2026-12-17",
-   "status": "scheduled"
+   "period": "2026-11",
+   "status": "released",
+   "actuals": {
+    "starts": 1191.0,
+    "permits": 1191.0
+   }
   },
   {
    "id": "import_prices-2026-12-17",
    "definition": "import_prices",
    "date": "2026-12-17",
-   "status": "scheduled"
+   "period": "2026-11",
+   "status": "released",
+   "actuals": {
+    "yoy": 9.7
+   }
   },
   {
    "id": "initial_claims-2026-12-17",
    "definition": "initial_claims",
    "date": "2026-12-17",
-   "status": "scheduled"
+   "period": "2026-12-12",
+   "status": "released",
+   "actuals": {
+    "initial_claims": 181.0
+   }
   },
   {
    "id": "philly_fed-2026-12-17",
    "definition": "philly_fed",
    "date": "2026-12-17",
-   "status": "scheduled"
+   "period": "2026-12",
+   "status": "released",
+   "actuals": {
+    "current_activity": 2.3
+   }
   },
   {
    "id": "baker_hughes-2026-12-18",
    "definition": "baker_hughes",
    "date": "2026-12-18",
-   "status": "scheduled"
+   "status": "released"
   },
   {
    "id": "boj_decision-2026-12-18",
    "definition": "boj_decision",
    "date": "2026-12-18",
-   "status": "scheduled"
+   "status": "released"
   },
   {
    "id": "cftc_cot-2026-12-18",
    "definition": "cftc_cot",
    "date": "2026-12-18",
-   "status": "scheduled"
+   "status": "released"
   },
   {
    "id": "earn-AAME-2026-12-18",
@@ -48080,7 +48101,7 @@
    "date": "2026-12-18",
    "title": "Atlantic American Corporation earnings",
    "symbol": "AAME",
-   "status": "scheduled"
+   "status": "released"
   },
   {
    "id": "earn-AREC-2026-12-18",
@@ -48088,7 +48109,7 @@
    "date": "2026-12-18",
    "title": "American Resources Corporation earnings",
    "symbol": "AREC",
-   "status": "scheduled"
+   "status": "released"
   },
   {
    "id": "earn-BDL-2026-12-18",
@@ -48096,7 +48117,7 @@
    "date": "2026-12-18",
    "title": "Flanigan'S Enterprises Incorporated earnings",
    "symbol": "BDL",
-   "status": "scheduled"
+   "status": "released"
   },
   {
    "id": "earn-BRN-2026-12-18",
@@ -48104,7 +48125,7 @@
    "date": "2026-12-18",
    "title": "Barnwell Industries Incorporated earnings",
    "symbol": "BRN",
-   "status": "scheduled"
+   "status": "released"
   },
   {
    "id": "earn-CCL-2026-12-18",
@@ -48112,7 +48133,7 @@
    "date": "2026-12-18",
    "title": "Carnival Corporation Limited earnings",
    "symbol": "CCL",
-   "status": "scheduled",
+   "status": "released",
    "time": "07:00",
    "note": "Before market open (typical time)",
    "star": true
@@ -48123,7 +48144,7 @@
    "date": "2026-12-18",
    "title": "Celularity Incorporated earnings",
    "symbol": "CELU",
-   "status": "scheduled"
+   "status": "released"
   },
   {
    "id": "earn-DRI-2026-12-18",
@@ -48131,7 +48152,7 @@
    "date": "2026-12-18",
    "title": "Darden Restaurants Incorporated earnings",
    "symbol": "DRI",
-   "status": "scheduled",
+   "status": "released",
    "time": "07:00",
    "note": "Before market open (typical time)",
    "star": true
@@ -48142,7 +48163,7 @@
    "date": "2026-12-18",
    "title": "Edesa Biotech Incorporated earnings",
    "symbol": "EDSA",
-   "status": "scheduled"
+   "status": "released"
   },
   {
    "id": "earn-ENLV-2026-12-18",
@@ -48150,7 +48171,7 @@
    "date": "2026-12-18",
    "title": "Enlivex Limited earnings",
    "symbol": "ENLV",
-   "status": "scheduled"
+   "status": "released"
   },
   {
    "id": "earn-OTLK-2026-12-18",
@@ -48158,7 +48179,7 @@
    "date": "2026-12-18",
    "title": "Outlook Therapeutics Incorporated earnings",
    "symbol": "OTLK",
-   "status": "scheduled"
+   "status": "released"
   },
   {
    "id": "earn-PVL-2026-12-18",
@@ -48166,7 +48187,7 @@
    "date": "2026-12-18",
    "title": "Permianville Royalty Trust earnings",
    "symbol": "PVL",
-   "status": "scheduled"
+   "status": "released"
   },
   {
    "id": "earn-SCLX-2026-12-18",
@@ -48174,7 +48195,7 @@
    "date": "2026-12-18",
    "title": "Scilex Holding Company earnings",
    "symbol": "SCLX",
-   "status": "scheduled"
+   "status": "released"
   },
   {
    "id": "earn-SGRX-2026-12-18",
@@ -48182,7 +48203,7 @@
    "date": "2026-12-18",
    "title": "Sangrix Incorporated earnings",
    "symbol": "SGRX",
-   "status": "scheduled"
+   "status": "released"
   },
   {
    "id": "earn-SIDU-2026-12-18",
@@ -48190,7 +48211,7 @@
    "date": "2026-12-18",
    "title": "Sidus Space Incorporated earnings",
    "symbol": "SIDU",
-   "status": "scheduled"
+   "status": "released"
   },
   {
    "id": "earn-TOUR-2026-12-18",
@@ -48198,7 +48219,7 @@
    "date": "2026-12-18",
    "title": "Tuniu Corporation earnings",
    "symbol": "TOUR",
-   "status": "scheduled"
+   "status": "released"
   },
   {
    "id": "earn-WGO-2026-12-18",
@@ -48206,7 +48227,7 @@
    "date": "2026-12-18",
    "title": "Winnebago Industries Incorporated earnings",
    "symbol": "WGO",
-   "status": "scheduled",
+   "status": "released",
    "time": "07:00",
    "note": "Before market open (typical time)"
   },
@@ -48216,19 +48237,19 @@
    "date": "2026-12-18",
    "title": "Cbdmd Incorporated earnings",
    "symbol": "YCBD",
-   "status": "scheduled"
+   "status": "released"
   },
   {
    "id": "options_expiration-2026-12-18",
    "definition": "options_expiration",
    "date": "2026-12-18",
-   "status": "scheduled"
+   "status": "released"
   },
   {
    "id": "quad_witching-2026-12-18",
    "definition": "quad_witching",
    "date": "2026-12-18",
-   "status": "scheduled"
+   "status": "released"
   },
   {
    "id": "umich_sentiment-2026-12-18",
@@ -50431,7 +50452,7 @@
    "id": "earn-AGNC-2027-01-25",
    "definition": "earnings",
    "date": "2027-01-25",
-   "title": "Agnc Investment Corp earnings",
+   "title": "Agnc Investment Corporation earnings",
    "symbol": "AGNC",
    "status": "scheduled"
   },
@@ -50439,7 +50460,7 @@
    "id": "earn-AGYS-2027-01-25",
    "definition": "earnings",
    "date": "2027-01-25",
-   "title": "Agilysys Inc earnings",
+   "title": "Agilysys Incorporated earnings",
    "symbol": "AGYS",
    "status": "scheduled"
   },
@@ -50447,7 +50468,7 @@
    "id": "earn-ARE-2027-01-25",
    "definition": "earnings",
    "date": "2027-01-25",
-   "title": "Alexandria Real Estate Equities Inc earnings",
+   "title": "Alexandria Real Estate Equities Incorporated earnings",
    "symbol": "ARE",
    "status": "scheduled",
    "time": "16:05",
@@ -50458,7 +50479,7 @@
    "id": "earn-BKR-2027-01-25",
    "definition": "earnings",
    "date": "2027-01-25",
-   "title": "Baker Hughes Co - Class A earnings",
+   "title": "Baker Hughes Company earnings",
    "symbol": "BKR",
    "status": "scheduled",
    "star": true
@@ -50475,7 +50496,7 @@
    "id": "earn-BOH-2027-01-25",
    "definition": "earnings",
    "date": "2027-01-25",
-   "title": "Bank Of Hawaii Corp earnings",
+   "title": "Bank Of Hawaii Corporation earnings",
    "symbol": "BOH",
    "status": "scheduled"
   },
@@ -50483,7 +50504,7 @@
    "id": "earn-BRO-2027-01-25",
    "definition": "earnings",
    "date": "2027-01-25",
-   "title": "Brown & Brown Inc earnings",
+   "title": "Brown & Brown Incorporated earnings",
    "symbol": "BRO",
    "status": "scheduled",
    "star": true
@@ -50492,7 +50513,7 @@
    "id": "earn-CBK-2027-01-25",
    "definition": "earnings",
    "date": "2027-01-25",
-   "title": "Commercial Bancgroup Inc earnings",
+   "title": "Commercial Bancgroup Incorporated earnings",
    "symbol": "CBK",
    "status": "scheduled"
   },
@@ -50500,7 +50521,7 @@
    "id": "earn-CBNK-2027-01-25",
    "definition": "earnings",
    "date": "2027-01-25",
-   "title": "Capital Bancorp Inc earnings",
+   "title": "Capital Bancorp Incorporated earnings",
    "symbol": "CBNK",
    "status": "scheduled"
   },
@@ -50508,7 +50529,7 @@
    "id": "earn-CHMG-2027-01-25",
    "definition": "earnings",
    "date": "2027-01-25",
-   "title": "Chemung Financial Corp earnings",
+   "title": "Chemung Financial Corporation earnings",
    "symbol": "CHMG",
    "status": "scheduled"
   },
@@ -50524,7 +50545,7 @@
    "id": "earn-CZWI-2027-01-25",
    "definition": "earnings",
    "date": "2027-01-25",
-   "title": "Citizens Community Bancorp Inc Md earnings",
+   "title": "Citizens Community Bancorp Incorporated earnings",
    "symbol": "CZWI",
    "status": "scheduled"
   },
@@ -50532,7 +50553,7 @@
    "id": "earn-DSY-2027-01-25",
    "definition": "earnings",
    "date": "2027-01-25",
-   "title": "Big Tree Cloud Holdings Ltd - Class A earnings",
+   "title": "Big Tree Cloud Holdings Limited earnings",
    "symbol": "DSY",
    "status": "scheduled"
   },
@@ -50540,7 +50561,7 @@
    "id": "earn-DX-2027-01-25",
    "definition": "earnings",
    "date": "2027-01-25",
-   "title": "Dynex Capital Inc earnings",
+   "title": "Dynex Capital Incorporated earnings",
    "symbol": "DX",
    "status": "scheduled"
   },
@@ -50548,7 +50569,7 @@
    "id": "earn-EFSC-2027-01-25",
    "definition": "earnings",
    "date": "2027-01-25",
-   "title": "Enterprise Financial Services Corp earnings",
+   "title": "Enterprise Financial Services Corporation earnings",
    "symbol": "EFSC",
    "status": "scheduled"
   },
@@ -50556,7 +50577,7 @@
    "id": "earn-EFSI-2027-01-25",
    "definition": "earnings",
    "date": "2027-01-25",
-   "title": "Eagle Financial Services Inc earnings",
+   "title": "Eagle Financial Services Incorporated earnings",
    "symbol": "EFSI",
    "status": "scheduled"
   },
@@ -50564,7 +50585,7 @@
    "id": "earn-FRBA-2027-01-25",
    "definition": "earnings",
    "date": "2027-01-25",
-   "title": "First Bank (Nj) earnings",
+   "title": "First Bank earnings",
    "symbol": "FRBA",
    "status": "scheduled"
   },
@@ -50572,7 +50593,7 @@
    "id": "earn-FRME-2027-01-25",
    "definition": "earnings",
    "date": "2027-01-25",
-   "title": "First Merchants Corp earnings",
+   "title": "First Merchants Corporation earnings",
    "symbol": "FRME",
    "status": "scheduled"
   },
@@ -50596,7 +50617,7 @@
    "id": "earn-GABC-2027-01-25",
    "definition": "earnings",
    "date": "2027-01-25",
-   "title": "German American Bancorp Inc earnings",
+   "title": "German American Bancorp Incorporated earnings",
    "symbol": "GABC",
    "status": "scheduled"
   },
@@ -50604,7 +50625,7 @@
    "id": "earn-GGG-2027-01-25",
    "definition": "earnings",
    "date": "2027-01-25",
-   "title": "Graco Inc earnings",
+   "title": "Graco Incorporated earnings",
    "symbol": "GGG",
    "status": "scheduled"
   },
@@ -50612,7 +50633,7 @@
    "id": "earn-HBCP-2027-01-25",
    "definition": "earnings",
    "date": "2027-01-25",
-   "title": "Home Bancorp Inc earnings",
+   "title": "Home Bancorp Incorporated earnings",
    "symbol": "HBCP",
    "status": "scheduled"
   },
@@ -50620,7 +50641,7 @@
    "id": "earn-HBT-2027-01-25",
    "definition": "earnings",
    "date": "2027-01-25",
-   "title": "Hbt Financial Inc earnings",
+   "title": "Hbt Financial Incorporated earnings",
    "symbol": "HBT",
    "status": "scheduled"
   },
@@ -50628,7 +50649,7 @@
    "id": "earn-LKFN-2027-01-25",
    "definition": "earnings",
    "date": "2027-01-25",
-   "title": "Lakeland Financial Corp earnings",
+   "title": "Lakeland Financial Corporation earnings",
    "symbol": "LKFN",
    "status": "scheduled"
   },
@@ -50636,7 +50657,7 @@
    "id": "earn-MNSB-2027-01-25",
    "definition": "earnings",
    "date": "2027-01-25",
-   "title": "Mainstreet Bancshares Inc earnings",
+   "title": "Mainstreet Bancshares Incorporated earnings",
    "symbol": "MNSB",
    "status": "scheduled"
   },
@@ -50652,7 +50673,7 @@
    "id": "earn-NBTB-2027-01-25",
    "definition": "earnings",
    "date": "2027-01-25",
-   "title": "Nbt Bancorp. Inc earnings",
+   "title": "Nbt Bancorp Incorporated earnings",
    "symbol": "NBTB",
    "status": "scheduled"
   },
@@ -50660,7 +50681,7 @@
    "id": "earn-NUE-2027-01-25",
    "definition": "earnings",
    "date": "2027-01-25",
-   "title": "Nucor Corp earnings",
+   "title": "Nucor Corporation earnings",
    "symbol": "NUE",
    "status": "scheduled",
    "star": true
@@ -50669,7 +50690,7 @@
    "id": "earn-NWBI-2027-01-25",
    "definition": "earnings",
    "date": "2027-01-25",
-   "title": "Northwest Bancshares Inc earnings",
+   "title": "Northwest Bancshares Incorporated earnings",
    "symbol": "NWBI",
    "status": "scheduled"
   },
@@ -50677,7 +50698,7 @@
    "id": "earn-OST-2027-01-25",
    "definition": "earnings",
    "date": "2027-01-25",
-   "title": "Ostin Technology Group Co Ltd - Class A earnings",
+   "title": "Ostin Technology Group Company Limited earnings",
    "symbol": "OST",
    "status": "scheduled"
   },
@@ -50685,7 +50706,7 @@
    "id": "earn-PEBK-2027-01-25",
    "definition": "earnings",
    "date": "2027-01-25",
-   "title": "Peoples Bancorp Of North Carolina Inc earnings",
+   "title": "Peoples Bancorp Of North Carolina Incorporated earnings",
    "symbol": "PEBK",
    "status": "scheduled"
   },
@@ -50693,7 +50714,7 @@
    "id": "earn-PRK-2027-01-25",
    "definition": "earnings",
    "date": "2027-01-25",
-   "title": "Park National Corp earnings",
+   "title": "Park National Corporation earnings",
    "symbol": "PRK",
    "status": "scheduled"
   },
@@ -50709,7 +50730,7 @@
    "id": "earn-RYAAY-2027-01-25",
    "definition": "earnings",
    "date": "2027-01-25",
-   "title": "Ryanair Holdings Plc earnings",
+   "title": "Ryanair Holdings Public Limited Company earnings",
    "symbol": "RYAAY",
    "status": "scheduled",
    "time": "07:00",
@@ -50719,7 +50740,7 @@
    "id": "earn-SANM-2027-01-25",
    "definition": "earnings",
    "date": "2027-01-25",
-   "title": "Sanmina Corp earnings",
+   "title": "Sanmina Corporation earnings",
    "symbol": "SANM",
    "status": "scheduled"
   },
@@ -50727,7 +50748,7 @@
    "id": "earn-SPFI-2027-01-25",
    "definition": "earnings",
    "date": "2027-01-25",
-   "title": "South Plains Financial Inc earnings",
+   "title": "South Plains Financial Incorporated earnings",
    "symbol": "SPFI",
    "status": "scheduled"
   },
@@ -50735,7 +50756,7 @@
    "id": "earn-STLD-2027-01-25",
    "definition": "earnings",
    "date": "2027-01-25",
-   "title": "Steel Dynamics Inc earnings",
+   "title": "Steel Dynamics Incorporated earnings",
    "symbol": "STLD",
    "status": "scheduled",
    "star": true
@@ -50744,7 +50765,7 @@
    "id": "earn-TFIN-2027-01-25",
    "definition": "earnings",
    "date": "2027-01-25",
-   "title": "Triumph Financial Inc earnings",
+   "title": "Triumph Financial Incorporated earnings",
    "symbol": "TFIN",
    "status": "scheduled"
   },
@@ -50752,7 +50773,7 @@
    "id": "earn-TSBK-2027-01-25",
    "definition": "earnings",
    "date": "2027-01-25",
-   "title": "Timberland Bancorp Inc earnings",
+   "title": "Timberland Bancorp Incorporated earnings",
    "symbol": "TSBK",
    "status": "scheduled"
   },
@@ -50760,7 +50781,7 @@
    "id": "earn-WAL-2027-01-25",
    "definition": "earnings",
    "date": "2027-01-25",
-   "title": "Western Alliance Bancorp earnings",
+   "title": "Western Alliance Bancorporation earnings",
    "symbol": "WAL",
    "status": "scheduled"
   },
@@ -50768,7 +50789,7 @@
    "id": "earn-WRB-2027-01-25",
    "definition": "earnings",
    "date": "2027-01-25",
-   "title": "W.R. Berkley Corp earnings",
+   "title": "W.R. Berkley Corporation earnings",
    "symbol": "WRB",
    "status": "scheduled",
    "star": true
@@ -50777,7 +50798,7 @@
    "id": "earn-WSFS-2027-01-25",
    "definition": "earnings",
    "date": "2027-01-25",
-   "title": "Wsfs Financial Corp earnings",
+   "title": "Wsfs Financial Corporation earnings",
    "symbol": "WSFS",
    "status": "scheduled"
   },
@@ -62857,6 +62878,30 @@
    "date": "2027-03-16",
    "title": "Trevi Therapeutics Inc earnings",
    "symbol": "TRVI",
+   "status": "scheduled"
+  },
+  {
+   "id": "earn-CKISF-2027-03-17",
+   "definition": "earnings",
+   "date": "2027-03-17",
+   "title": "Ckisf earnings",
+   "symbol": "CKISF",
+   "status": "scheduled"
+  },
+  {
+   "id": "earn-HEGIF-2027-03-17",
+   "definition": "earnings",
+   "date": "2027-03-17",
+   "title": "Hegif earnings",
+   "symbol": "HEGIF",
+   "status": "scheduled"
+  },
+  {
+   "id": "earn-SERA-2027-03-17",
+   "definition": "earnings",
+   "date": "2027-03-17",
+   "title": "Sera Prognostics Inc Class A earnings",
+   "symbol": "SERA",
    "status": "scheduled"
   },
   {
